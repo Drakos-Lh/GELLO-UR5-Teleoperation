@@ -2,6 +2,17 @@
 
 GELLO-based teleoperation system for UR5 robotic manipulators.
 
+## Demo: GELLO–UR5e Teleoperation
+
+Real-time teleoperation of a simulated UR5e robotic arm
+using a physical GELLO controller.
+
+### Experiment 01 — MuJoCo Simulation
+
+https://github.com/user-attachments/assets/94c63128-e54b-474f-97c9-d4ba29c43b41
+
+
+
 ## Project Overview
 
 This project implements a GELLO-based robotic teleoperation
