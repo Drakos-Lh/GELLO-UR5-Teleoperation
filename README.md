@@ -9,7 +9,9 @@ using a physical GELLO controller.
 
 ### Experiment 01 — MuJoCo Simulation
 
-https://github.com/user-attachments/assets/94c63128-e54b-474f-97c9-d4ba29c43b41
+https://github.com/user-attachments/assets/94ca0577-3454-4388-bb81-96d067d19388
+
+
 
 
 
