@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+*.key
+*.pem
+*.mp4
+*.zip
+.vscode/
+gello_software/
